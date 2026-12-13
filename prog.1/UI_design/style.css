@@ -1,0 +1,31 @@
+/* 给网页背景颜色 */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* 给标题添加颜色 */
+h1 {
+    color: #333;
+}
+
+/* 给段落添加一些空间 */
+p {
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* 给按钮添加样式 */
+button {
+    background-color: #4CAF50;  /* 绿色 */
+    color: white;  /* 白色文字 */
+    padding: 15px 32px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;  /* 鼠标悬停时变成手形 */
+}
+
+button:hover {
+    background-color: #45a049;  /* 悬停时变色 */
+}

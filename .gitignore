@@ -1,0 +1,10 @@
+.gradio/
+.venv/
+__pycache__/
+*.pyc
+pth/
+video/
+*.pth
+*.pt
+*.mp4
+*.avi
